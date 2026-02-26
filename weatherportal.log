@@ -1,0 +1,557 @@
+Portal started...
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5009
+ * Running on http://10.10.149.252:5009
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [25/Feb/2026 18:25:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 18:25:08] "GET /static/images/longhorn.png HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 18:25:08] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+Portal started...
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5009
+ * Running on http://10.10.149.252:5009
+[33mPress CTRL+C to quit[0m
+Portal started...
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5009
+ * Running on http://10.10.149.252:5009
+[33mPress CTRL+C to quit[0m
+ * Restarting with watchdog (windowsapi)
+Portal started...
+ * Debugger is active!
+ * Debugger PIN: 677-993-374
+Portal started...
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5009
+ * Running on http://10.10.149.252:5009
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [25/Feb/2026 22:25:22] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 22:25:22] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 22:25:25] "[33mGET /admin HTTP/1.1[0m" 404 -
+Portal started...
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5009
+ * Running on http://10.10.149.252:5009
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [25/Feb/2026 22:27:04] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 22:27:04] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 22:27:08] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 22:27:08] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 22:30:15] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 22:30:15] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+Portal started...
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5009
+ * Running on http://10.10.149.252:5009
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [25/Feb/2026 22:30:26] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 22:30:26] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+Portal started...
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5009
+ * Running on http://10.10.149.252:5009
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [25/Feb/2026 22:32:03] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 22:32:03] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 22:32:07] "[31m[1mPOST /admin HTTP/1.1[0m" 405 -
+Portal started...
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5009
+ * Running on http://10.10.149.252:5009
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [25/Feb/2026 22:33:07] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 22:33:08] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 22:33:12] "[31m[1mPOST /admin HTTP/1.1[0m" 405 -
+Portal started...
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5009
+ * Running on http://10.10.149.252:5009
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [25/Feb/2026 22:36:10] "[31m[1mPOST /admin HTTP/1.1[0m" 405 -
+Portal started...
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5009
+ * Running on http://10.10.149.252:5009
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [25/Feb/2026 22:37:26] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 22:37:26] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 22:37:30] "POST /adminlogin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 22:37:30] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 22:37:30] "GET /static/scripts/inputhandler.js HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 22:38:13] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+Portal started...
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5009
+ * Running on http://10.10.149.252:5009
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [25/Feb/2026 22:41:35] "POST /adminlogin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 22:41:35] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 22:41:35] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside addcity
+127.0.0.1 - - [25/Feb/2026 22:41:40] "GET /addcity?city_name=bread HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 22:41:40] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 22:41:40] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside city_status
+City status:bread
+Username:admin City:bread
+{'name': 'bread'}
+127.0.0.1 - - [25/Feb/2026 22:41:41] "GET /status?city=bread HTTP/1.1" 200 -
+Portal started...
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5009
+ * Running on http://10.10.149.252:5009
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [25/Feb/2026 22:45:47] "POST /adminlogin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 22:45:48] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 22:45:48] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside addcity
+127.0.0.1 - - [25/Feb/2026 22:45:53] "GET /addcity?city_name=Austin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 22:45:53] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 22:45:53] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside city_status
+City status:Austin
+Username:admin City:Austin
+{'name': 'Austin'}
+127.0.0.1 - - [25/Feb/2026 22:45:54] "GET /status?city=Austin HTTP/1.1" 200 -
+Portal started...
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5009
+ * Running on http://10.10.149.252:5009
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [25/Feb/2026 22:49:09] "POST /adminlogin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 22:49:10] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 22:49:10] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside addcity
+127.0.0.1 - - [25/Feb/2026 22:49:13] "GET /addcity?city_name=Austin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 22:49:13] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 22:49:13] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside city_status
+City status:Austin
+Username:admin City:Austin
+{'name': 'Austin', 'month': '', 'year': '', 'params': []}
+127.0.0.1 - - [25/Feb/2026 22:49:14] "GET /status?city=Austin HTTP/1.1" 200 -
+Portal started...
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5009
+ * Running on http://10.10.149.252:5009
+[33mPress CTRL+C to quit[0m
+Exception on /adminlogin [POST]
+Traceback (most recent call last):
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\wtshi\OneDrive\Desktop\cs\!junior\CS329e\assignment2\a2\application.py", line 239, in adminlogin
+    return render_template(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\jinja2\environment.py", line 1084, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\jinja2\environment.py", line 1013, in get_template
+    return self._load_template(name, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\jinja2\environment.py", line 972, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\jinja2\loaders.py", line 138, in load
+    code = environment.compile(source, name, filename)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\jinja2\environment.py", line 768, in compile
+    self.handle_exception(source=source_hint)
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\jinja2\environment.py", line 939, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "c:\Users\wtshi\OneDrive\Desktop\cs\!junior\CS329e\assignment2\a2\templates\welcome.html", line 94, in template
+    {% endfor %}
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'endfor'.
+127.0.0.1 - - [25/Feb/2026 22:58:41] "[35m[1mPOST /adminlogin HTTP/1.1[0m" 500 -
+Portal started...
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5009
+ * Running on http://10.10.149.252:5009
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [25/Feb/2026 22:59:22] "POST /adminlogin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 22:59:22] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 22:59:22] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside addcity
+127.0.0.1 - - [25/Feb/2026 22:59:25] "GET /addcity?city_name=Austin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 22:59:25] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 22:59:25] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside city_status
+City status:Austin
+Username:admin City:Austin
+{'name': 'Austin', 'month': '', 'year': '', 'params': []}
+127.0.0.1 - - [25/Feb/2026 22:59:26] "GET /status?city=Austin HTTP/1.1" 200 -
+Portal started...
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5009
+ * Running on http://10.10.149.252:5009
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [25/Feb/2026 23:01:03] "POST /adminlogin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 23:01:03] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 23:01:03] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+Inside addcity
+127.0.0.1 - - [25/Feb/2026 23:01:06] "GET /addcity?city_name=Austin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 23:01:06] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 23:01:06] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside city_status
+City status:Austin
+Username:admin City:Austin
+{'name': 'Austin', 'month': '', 'year': '', 'params': []}
+127.0.0.1 - - [25/Feb/2026 23:01:07] "GET /status?city=Austin HTTP/1.1" 200 -
+Portal started...
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5009
+ * Running on http://10.10.149.252:5009
+[33mPress CTRL+C to quit[0m
+Inside addcity
+127.0.0.1 - - [25/Feb/2026 23:04:43] "GET /addcity?city_name=Austin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 23:04:43] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 23:04:43] "GET /static/scripts/inputhandler.js HTTP/1.1" 200 -
+Inside city_status
+City status:Austin
+Username: City:Austin
+{'name': 'Austin', 'month': '', 'year': '', 'params': []}
+127.0.0.1 - - [25/Feb/2026 23:04:45] "GET /status?city=Austin HTTP/1.1" 200 -
+Inside addcity
+127.0.0.1 - - [25/Feb/2026 23:04:59] "GET /addcity?city_name=San+Antonio HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 23:04:59] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 23:04:59] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside city_status
+City status:San
+Username: City:San
+Exception on /status [GET]
+Traceback (most recent call last):
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\wtshi\OneDrive\Desktop\cs\!junior\CS329e\assignment2\a2\application.py", line 94, in city_status
+    op['name'] = city_details.name
+                 ^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'name'
+127.0.0.1 - - [25/Feb/2026 23:05:00] "[35m[1mGET /status?city=San HTTP/1.1[0m" 500 -
+Inside city_status
+City status:San
+Username: City:San
+Exception on /status [GET]
+Traceback (most recent call last):
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\wtshi\OneDrive\Desktop\cs\!junior\CS329e\assignment2\a2\application.py", line 94, in city_status
+    op['name'] = city_details.name
+                 ^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'name'
+127.0.0.1 - - [25/Feb/2026 23:05:02] "[35m[1mGET /status?city=San HTTP/1.1[0m" 500 -
+Inside city_status
+City status:Austin
+Username: City:Austin
+{'name': 'Austin', 'month': '', 'year': '', 'params': []}
+127.0.0.1 - - [25/Feb/2026 23:05:03] "GET /status?city=Austin HTTP/1.1" 200 -
+Inside city_status
+City status:San
+Username: City:San
+Exception on /status [GET]
+Traceback (most recent call last):
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\wtshi\OneDrive\Desktop\cs\!junior\CS329e\assignment2\a2\application.py", line 94, in city_status
+    op['name'] = city_details.name
+                 ^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'name'
+127.0.0.1 - - [25/Feb/2026 23:05:04] "[35m[1mGET /status?city=San HTTP/1.1[0m" 500 -
+Inside city_status
+City status:San
+Username: City:San
+Exception on /status [GET]
+Traceback (most recent call last):
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\wtshi\OneDrive\Desktop\cs\!junior\CS329e\assignment2\a2\application.py", line 94, in city_status
+    op['name'] = city_details.name
+                 ^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'name'
+127.0.0.1 - - [25/Feb/2026 23:05:05] "[35m[1mGET /status?city=San HTTP/1.1[0m" 500 -
+Inside addcity
+127.0.0.1 - - [25/Feb/2026 23:05:06] "GET /addcity?city_name=San+Antonio HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 23:05:06] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 23:05:06] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside city_status
+City status:San
+Username: City:San
+Exception on /status [GET]
+Traceback (most recent call last):
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\wtshi\OneDrive\Desktop\cs\!junior\CS329e\assignment2\a2\application.py", line 94, in city_status
+    op['name'] = city_details.name
+                 ^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'name'
+127.0.0.1 - - [25/Feb/2026 23:05:07] "[35m[1mGET /status?city=San HTTP/1.1[0m" 500 -
+Inside city_status
+City status:San
+Username: City:San
+Exception on /status [GET]
+Traceback (most recent call last):
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\wtshi\OneDrive\Desktop\cs\!junior\CS329e\assignment2\a2\application.py", line 94, in city_status
+    op['name'] = city_details.name
+                 ^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'name'
+127.0.0.1 - - [25/Feb/2026 23:05:08] "[35m[1mGET /status?city=San HTTP/1.1[0m" 500 -
+127.0.0.1 - - [25/Feb/2026 23:05:24] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 23:05:24] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 23:05:25] "POST /adminlogin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 23:05:25] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 23:05:25] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside city_status
+City status:San
+Username:admin City:San
+Exception on /status [GET]
+Traceback (most recent call last):
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\wtshi\OneDrive\Desktop\cs\!junior\CS329e\assignment2\a2\application.py", line 94, in city_status
+    op['name'] = city_details.name
+                 ^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'name'
+127.0.0.1 - - [25/Feb/2026 23:05:26] "[35m[1mGET /status?city=San HTTP/1.1[0m" 500 -
+Inside city_status
+City status:San
+Username:admin City:San
+Exception on /status [GET]
+Traceback (most recent call last):
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\wtshi\OneDrive\Desktop\cs\!junior\CS329e\assignment2\a2\application.py", line 94, in city_status
+    op['name'] = city_details.name
+                 ^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'name'
+127.0.0.1 - - [25/Feb/2026 23:05:27] "[35m[1mGET /status?city=San HTTP/1.1[0m" 500 -
+Inside city_status
+City status:San
+Username:admin City:San
+Exception on /status [GET]
+Traceback (most recent call last):
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wtshi\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\wtshi\OneDrive\Desktop\cs\!junior\CS329e\assignment2\a2\application.py", line 94, in city_status
+    op['name'] = city_details.name
+                 ^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'name'
+127.0.0.1 - - [25/Feb/2026 23:05:28] "[35m[1mGET /status?city=San HTTP/1.1[0m" 500 -
+Inside city_status
+City status:Austin
+Username:admin City:Austin
+{'name': 'Austin', 'month': '', 'year': '', 'params': []}
+127.0.0.1 - - [25/Feb/2026 23:05:28] "GET /status?city=Austin HTTP/1.1" 200 -
+Portal started...
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5009
+ * Running on http://10.10.149.252:5009
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [25/Feb/2026 23:05:39] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 23:05:39] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 23:05:42] "POST /adminlogin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 23:05:42] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 23:05:42] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside addcity
+127.0.0.1 - - [25/Feb/2026 23:05:44] "GET /addcity?city_name=Austin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 23:05:44] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 23:05:44] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside city_status
+City status:Austin
+Username:admin City:Austin
+{'name': 'Austin', 'month': '', 'year': '', 'params': []}
+127.0.0.1 - - [25/Feb/2026 23:05:45] "GET /status?city=Austin HTTP/1.1" 200 -
+Inside addcity
+127.0.0.1 - - [25/Feb/2026 23:05:49] "GET /addcity?city_name=Dallas HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 23:05:49] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 23:05:49] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside city_status
+City status:Dallas
+Username:admin City:Dallas
+{'name': 'Dallas', 'month': '', 'year': '', 'params': []}
+127.0.0.1 - - [25/Feb/2026 23:05:50] "GET /status?city=Dallas HTTP/1.1" 200 -
+Portal started...
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5009
+ * Running on http://10.10.149.252:5009
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [25/Feb/2026 23:10:35] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 23:10:35] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 23:10:36] "POST /adminlogin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 23:10:36] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 23:10:36] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside addcity
+127.0.0.1 - - [25/Feb/2026 23:10:41] "GET /addcity?city_name=Austin HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 23:10:41] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 23:10:41] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside city_status
+City status:Austin
+Username:admin City:Austin
+{'name': 'Austin', 'month': '', 'year': '', 'params': []}
+127.0.0.1 - - [25/Feb/2026 23:10:42] "GET /status?city=Austin HTTP/1.1" 200 -
+Inside addcity
+127.0.0.1 - - [25/Feb/2026 23:10:44] "GET /addcity?city_name=Dallas HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 23:10:44] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 23:10:44] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside city_status
+City status:Dallas
+Username:admin City:Dallas
+{'name': 'Dallas', 'month': '', 'year': '', 'params': []}
+127.0.0.1 - - [25/Feb/2026 23:10:46] "GET /status?city=Dallas HTTP/1.1" 200 -
+Logout called.
+Before returning...
+127.0.0.1 - - [25/Feb/2026 23:10:49] "GET /logout HTTP/1.1" 200 -
+Username:user
+Password:pwd
+127.0.0.1 - - [25/Feb/2026 23:10:55] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 23:10:55] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 23:10:55] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside registercity
+City:Houston Year:2022 Month:12
+['TMAX', 'TMIN']
+127.0.0.1 - - [25/Feb/2026 23:11:10] "GET /registercity?city_name=Houston&year=2022&month=12&max_temp=max_temp&min_temp=min_temp HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 23:11:10] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 23:11:10] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside registercity
+City:Austin Year:2022 Month:12
+[]
+127.0.0.1 - - [25/Feb/2026 23:11:18] "GET /registercity?city_name=Austin&year=2022&month=12 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 23:11:18] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 23:11:18] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside city_status
+City status:Austin
+Username:user City:Austin
+{'name': 'Austin', 'month': '12', 'year': '2022', 'params': []}
+127.0.0.1 - - [25/Feb/2026 23:11:19] "GET /status?city=Austin HTTP/1.1" 200 -
+Inside registercity
+City:Dallas Year:2025 Month:1
+['TMAX', 'PRCP']
+127.0.0.1 - - [25/Feb/2026 23:11:28] "GET /registercity?city_name=Dallas&year=2025&month=1&max_temp=max_temp&precipitation=precipitation HTTP/1.1" 200 -
+127.0.0.1 - - [25/Feb/2026 23:11:28] "[36mGET /static/images/longhorn.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [25/Feb/2026 23:11:28] "[36mGET /static/scripts/inputhandler.js HTTP/1.1[0m" 304 -
+Inside city_status
+City status:Dallas
+Username:user City:Dallas
+{'name': 'Dallas', 'month': '1', 'year': '2025', 'params': ['TMAX', 'PRCP']}
+127.0.0.1 - - [25/Feb/2026 23:11:30] "GET /status?city=Dallas HTTP/1.1" 200 -
